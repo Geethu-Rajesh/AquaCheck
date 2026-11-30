@@ -1,0 +1,2 @@
+Best_Threshold,Validation_Accuracy,Validation_Precision,Validation_Recall,Validation_F1,Validation_Macro_F1,Validation_Balanced_Accuracy
+0.45,0.6908396946564885,0.6346153846153846,0.4852941176470588,0.55,0.6572674418604652,0.6535845588235294

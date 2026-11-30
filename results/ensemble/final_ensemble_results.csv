@@ -1,0 +1,2 @@
+Model,Threshold,Accuracy,Precision,Recall,F1_Score,Macro_F1,ROC_AUC,Balanced_Accuracy
+Soft Voting - Validation Selected Threshold,0.45,0.6676829268292683,0.5989583333333334,0.44921875,0.5133928571428571,0.6305390211640212,0.6759765625,0.628359375

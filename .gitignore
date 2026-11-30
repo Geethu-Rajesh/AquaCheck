@@ -1,0 +1,32 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# CatBoost logs
+catboost_info/
+
+# IDE settings
+.vscode/
+
+# CGWB archive
+CGWB_Archive/
+dataset/cgwb_raw/
+dataset/cgwb_processed/
+
+# Keep only final AquaCheck models
+models/*
+!models/final_water_potability_model.pkl
+!models/preprocessor.pkl
+
+# Python cache
+.pytest_cache/

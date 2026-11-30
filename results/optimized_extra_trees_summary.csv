@@ -1,0 +1,2 @@
+Best CV Accuracy,Test Accuracy,Best Parameters
+0.6824427480916031,0.6646341463414634,"{'model__class_weight': 'balanced_subsample', 'model__max_depth': 20, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 1, 'model__min_samples_split': 4, 'model__n_estimators': 500}"
